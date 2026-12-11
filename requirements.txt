@@ -1,0 +1,8 @@
+# Windows AMD training uses the original DirectML stack.
+torch==2.4.1
+torchvision==0.19.1
+numpy>=2
+Pillow
+opencv-python
+torch-directml==0.2.5.dev240914; sys_platform == "win32"
+# Optional Windows speech: pywin32
