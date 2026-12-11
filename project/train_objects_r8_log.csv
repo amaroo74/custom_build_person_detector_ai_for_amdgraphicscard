@@ -1,0 +1,4 @@
+epoch,lr,train_loss,train_obj,train_bbox,train_kind,grad_norm,skipped,val_loss_raw,val_loss_ema,val_obj_ema,val_bbox_ema,val_kind_ema,val_auc_ema,val_iou_ema,val_iou50_ema,val_car_right,val_bus_right,val_truck_right,val_motorcycle_right,val_bicycle_right,val_chair_right,val_bench_right,val_couch_right,seconds
+1,1.541e-04,3.2224,0.0509,0.5257,0.5432,7.391,0,2.9365,2.9486,0.0275,0.4528,0.6571,0.9842,0.6815,0.8356,0.8207,0.8582,0.5194,0.9582,0.7716,0.8283,0.6102,0.6199,4577
+2,5.831e-05,3.0916,0.0491,0.5075,0.5051,7.295,0,2.8892,2.8687,0.0265,0.4450,0.6169,0.9850,0.6853,0.8412,0.7868,0.8759,0.5810,0.9398,0.7772,0.8892,0.5795,0.6126,4464
+3,1.000e-05,3.0192,0.0481,0.4983,0.4795,7.395,0,2.8591,2.8554,0.0268,0.4425,0.6160,0.9856,0.6877,0.8437,0.8063,0.8599,0.5611,0.9474,0.7790,0.8782,0.6073,0.6634,4433
